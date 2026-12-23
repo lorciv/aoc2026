@@ -6,5 +6,5 @@ My solutions to this year's Advent of Code.
 
 Solving this puzzle in Go was harder than I expected. It is much simpler using shell utilities, or Excel.
 
-* Test: 186276
-* Answer: 281965740
+* Part 1: test is 186276, answer 281965740
+* Part 2: test is 193050, answer 143638748
