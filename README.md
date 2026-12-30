@@ -8,3 +8,7 @@ Solving this puzzle in Go was harder than I expected. It is much simpler using s
 
 * Part 1: test is 186276, answer 281965740
 * Part 2: test is 193050, answer 143638748
+
+# Day 2
+
+Easy to solve, but code feels too complex.
