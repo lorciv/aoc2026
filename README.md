@@ -17,3 +17,7 @@ Easy to solve, but code feels too complex.
 ## Day 3
 
 Grids, geometry and some logic.
+
+## Day 4
+
+Some kind of search tree.
